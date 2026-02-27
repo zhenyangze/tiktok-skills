@@ -117,5 +117,11 @@ description: TikTok短视频带货创作全指南，包括内容策划、拍摄�
 
 ## 相关资源
 
+- 内容策划指南：[content-strategy.md](references/content-strategy.md)
+- 拍摄技巧详解：[filming-techniques.md](references/filming-techniques.md)
+- 剪辑制作技巧：[production-tips.md](references/production-tips.md)
+- 爆款视频公式：[viral-video-formula.md](references/viral-video-formula.md)
+- 流量获取指南：[traffic-growth.md](references/traffic-growth.md)
+
 - 爆款视频公式: [viral-video-formula.md](references/viral-video-formula.md)
 - 拍摄技巧详解: [filming-techniques.md](references/filming-techniques.md)

@@ -174,6 +174,14 @@ description: TikTok店铺日常运营管理指南，包括订单处理、客服�
 
 ## 相关资源
 
+- 订单处理流程：[order-processing.md](references/order-processing.md)
+- 客服话术指南：[customer-service-guide.md](references/customer-service-guide.md)
+- 客服沟通手册：[customer-communication.md](references/customer-communication.md)
+- 纠纷处理手册：[dispute-handling.md](references/dispute-handling.md)
+- 评分优化指南：[rating-optimization.md](references/rating-optimization.md)
+- 店铺优化指南：[optimization-guide.md](references/optimization-guide.md)
+- API 参考：[api_reference.md](references/api_reference.md)
+
 - 订单处理流程: [order-processing.md](references/order-processing.md)
 - 客服话术指南: [customer-service-guide.md](references/customer-service-guide.md)
 - 纠纷处理手册: [dispute-handling.md](references/dispute-handling.md)

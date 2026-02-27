@@ -95,6 +95,13 @@ description: TikTok Shop全流程入驻指南，涵盖资质准备、店铺搭�
 
 ## 相关资源
 
+- 美区入驻要求：[us-market-requirements.md](references/us-market-requirements.md)
+- 英区入驻要求：[uk-market-requirements.md](references/uk-market-requirements.md)
+- 东南亚入驻要求：[sea-market-requirements.md](references/sea-market-requirements.md)
+- 审核材料清单：[audit-checklist.md](references/audit-checklist.md)
+- 后台操作指南：[backend-guide.md](references/backend-guide.md)
+- 常见问题解答：[faq.md](references/faq.md)
+
 - 美区入驻要求: [us-market-requirements.md](references/us-market-requirements.md)
 - 英区入驻要求: [uk-market-requirements.md](references/uk-market-requirements.md)
 - 东南亚入驻要求: [sea-market-requirements.md](references/sea-market-requirements.md)

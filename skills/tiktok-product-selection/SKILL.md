@@ -105,6 +105,10 @@ description: TikTok电商选品全攻略，包括市场分析、爆款挖掘、�
 
 ## 相关资源
 
+- 2025 热销类目：[hot-categories-2025.md](references/hot-categories-2025.md)
+- 利润计算指南：[profit-calculator-guide.md](references/profit-calculator-guide.md)
+- 利润计算脚本：[profit_calculator.py](scripts/profit_calculator.py)
+
 - 2025热销类目: [hot-categories-2025.md](references/hot-categories-2025.md)
 - 利润计算指南: [profit-calculator-guide.md](references/profit-calculator-guide.md)
 - 利润计算脚本: [profit_calculator.py](scripts/profit_calculator.py)
