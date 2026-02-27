@@ -1,4 +1,7 @@
-# TikTok Pricing Strategy Skill
+---
+name: tiktok-pricing-strategy
+description: TikTok 定价策略优化，包括达人报价、商品定价、促销方案、利润计算。使用场景：(1) TikTok 达人报价 (2) TikTok 商品定价 (3) TikTok 促销方案 (4) TikTok 利润计算 (5) TikTok 竞品价格分析 (6) TikTok 佣金率参考
+---
 
 ## 概述
 

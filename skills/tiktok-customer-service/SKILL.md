@@ -1,4 +1,7 @@
-# TikTok Customer Service Skill
+---
+name: tiktok-customer-service
+description: TikTok 智能客服助手，处理客户咨询、评价回复、售后服务。使用场景：(1) TikTok 客服话术 (2) TikTok 评价回复模板 (3) TikTok 售后处理 (4) TikTok FAQ 管理 (5) TikTok 客户分层 (6) TikTok 情绪识别
+---
 
 ## 概述
 
