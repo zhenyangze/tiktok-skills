@@ -176,6 +176,4 @@ description: TikTok电商数据分析指南，包括数据监控、指标解读�
 
 ## 相关资源
 
-- 关键指标指南: [key-metrics-guide.md](references/key-metrics-guide.md)
-- 第三方工具: [third-party-tools.md](references/third-party-tools.md)
-- 数据决策框架: [decision-framework.md](references/decision-framework.md)
+- 数据指标参考: [data-metrics.md](references/data-metrics.md)

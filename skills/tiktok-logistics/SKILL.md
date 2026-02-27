@@ -149,7 +149,4 @@ description: TikTok跨境物流全流程指南，包括物流模式、成本计�
 
 ## 相关资源
 
-- 物流选项对比: [shipping-options.md](references/shipping-options.md)
-- 运费计算: [shipping-costs.md](references/shipping-costs.md)
-- 时效要求: [delivery-requirements.md](references/delivery-requirements.md)
-- 退换货处理: [returns-handling.md](references/returns-handling.md)
+- 物流发货规范: [shipping-standards.md](references/shipping-standards.md)

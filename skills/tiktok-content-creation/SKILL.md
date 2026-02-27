@@ -147,7 +147,4 @@ description: TikTok内容创作工具与资源汇总，包括视频工具、图�
 
 ## 相关资源
 
-- 视频剪辑指南: [video-editing-tools.md](references/video-editing-tools.md)
-- 设计工具详解: [design-tools.md](references/design-tools.md)
-- AI工具汇总: [ai-tools.md](references/ai-tools.md)
-- 素材资源库: [resource-library.md](references/resource-library.md)
+- 视频结构参考: [video-structure.md](references/video-structure.md)

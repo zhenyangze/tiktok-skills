@@ -142,6 +142,4 @@ description: TikTok Ads广告投放全流程指南，包括账户设置、广告
 
 ## 相关资源
 
-- 广告类型指南: [ad-types-guide.md](references/ad-types-guide.md)
-- 定向策略: [targeting-strategies.md](references/targeting-strategies.md)
-- 创意指南: [creative-guidelines.md](references/creative-guidelines.md)
+- 广告规格参考: [ad-specs.md](references/ad-specs.md)

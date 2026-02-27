@@ -134,7 +134,4 @@ description: TikTok账号增长运营指南，包括账号定位、内容规划�
 
 ## 相关资源
 
-- 账号定位指南: [account-positioning.md](references/account-positioning.md)
-- 内容规划模板: [content-planning.md](references/content-planning.md)
-- 增长策略详解: [growth-strategies.md](references/growth-strategies.md)
-- 账号保护措施: [account-protection.md](references/account-protection.md)
+- 增长指标参考: [growth-metrics.md](references/growth-metrics.md)

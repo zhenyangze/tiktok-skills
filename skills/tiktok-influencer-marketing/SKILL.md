@@ -147,7 +147,4 @@ ROI = (达人带来的销售额 - 达人合作成本) / 达人合作成本 × 10
 
 ## 相关资源
 
-- 达人层级划分: [influencer-tiers.md](references/influencer-tiers.md)
-- 筛选标准: [screening-criteria.md](references/screening-criteria.md)
-- 合作模式对比: [cooperation-models.md](references/cooperation-models.md)
-- ROI计算方法: [roi-calculation.md](references/roi-calculation.md)
+- 达人分级参考: [influencer-tiers.md](references/influencer-tiers.md)

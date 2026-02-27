@@ -121,6 +121,4 @@ description: TikTok直播带货全流程指南，包括主播培养、脚本设�
 
 ## 相关资源
 
-- 直播脚本模板: [stream-script-templates.md](references/stream-script-templates.md)
-- 主播培训指南: [host-training-guide.md](references/host-training-guide.md)
-- 转化技巧汇总: [conversion-techniques.md](references/conversion-techniques.md)
+- 直播脚本参考: [live-script.md](references/live-script.md)

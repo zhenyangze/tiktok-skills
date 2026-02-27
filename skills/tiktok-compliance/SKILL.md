@@ -194,8 +194,4 @@ description: TikTok平台规则与合规指南，包括内容规范、商品合�
 
 ## 相关资源
 
-- 内容规范细则: [content-guidelines.md](references/content-guidelines.md)
-- 商品合规清单: [product-compliance.md](references/product-compliance.md)
-- 广告规则: [advertising-rules.md](references/advertising-rules.md)
-- 税务合规指南: [tax-compliance.md](references/tax-compliance.md)
-- 申诉指南: [appeal-guide.md](references/appeal-guide.md)
+- 合规规范参考: [compliance-rules.md](references/compliance-rules.md)
